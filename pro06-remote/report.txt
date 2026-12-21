@@ -1,0 +1,5 @@
+❯ time curl -s -n -o /dev/null http://localhost:8081/artifactory/maven-central/junit/junit/4.13.2/junit-4.13.2.jar
+curl -s -n -o /dev/null   0.00s user 0.01s system 3% cpu 0.488 total
+
+❯ time curl -s -n -o /dev/null http://localhost:8081/artifactory/maven-central/junit/junit/4.13.2/junit-4.13.2.jar
+curl -s -n -o /dev/null   0.01s user 0.01s system 15% cpu 0.123 total
