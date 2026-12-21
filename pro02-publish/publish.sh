@@ -4,13 +4,15 @@
 set -euo pipefail
 
 VERSION="${1:?Использование: ./publish.sh <версия>}"
-PASSWORD="Sorryboutthat2021"   # ВПИШИТЕ пароль
+PASSWORD="${ART_PASSWORD:?Задайте переменную ART_PASSWORD}"
 REPO="myapp-local"
 ART_URL="http://localhost:8081/artifactory"
 ART_NAME="myapp-$VERSION.tar.gz"
 
 # 1. ВПИШИТЕ команду упаковки каталога myapp в архив $ART_NAME
 #    (вы делали это в задании 6):
+
+echo "$VERSION" > ../task06-build-app/myapp/VERSION
 tar -czf $ART_NAME -C ../task06-build-app/myapp .
 
 # 2. Загружаем и запоминаем HTTP-код ответа

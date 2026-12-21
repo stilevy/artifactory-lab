@@ -1,0 +1,29 @@
+❯
+./publish.sh 1.2.0
+./publish.sh: line 7: ART_PASSWORD: Задайте переменную ART_PASSWORD
+
+❯
+export ART_PASSWORD='Sorryboutthat2021'
+❯
+./publish.sh 1.2.0 
+
+Опубликовано: myapp-local/myapp/1.2.0/myapp-1.2.0.tar.gz
+
+
+❯ curl -n http://localhost:8081/artifactory/api/repositories
+[ {
+  "key" : "example-repo-local",
+  "description" : "Example artifactory repository",
+  "type" : "LOCAL",
+  "url" : "http://localhost:8081/artifactory/example-repo-local",
+  "packageType" : "Generic"
+}, {
+  "key" : "myapp-local",
+  "description" : "",
+  "type" : "LOCAL",
+  "url" : "http://localhost:8081/artifactory/myapp-local",
+  "packageType" : "Generic"
+} ]%
+
+
+наверное, выбрал бы второй вариант, кажется безопаснее
