@@ -1,0 +1,30 @@
+❯ curl -u admin:Sorryboutthat2021 -T myapp-1.2.0.tar.gz \
+  http://localhost:8081/artifactory/myapp-dev-local/myapp/1.2.0/myapp-1.2.0.tar.gz
+{
+  "repo" : "myapp-dev-local",
+  "path" : "/myapp/1.2.0/myapp-1.2.0.tar.gz",
+  "created" : "2026-12-22T12:35:36.119Z",
+  "createdBy" : "admin",
+  "downloadUri" : "http://localhost:8081/artifactory/myapp-dev-local/myapp/1.2.0/myapp-1.2.0.tar.gz",
+  "mimeType" : "application/x-gzip",
+  "size" : "562",
+  "checksums" : {
+    "sha1" : "c236239f995b8c0900e2f32db39c8e6a46edf0dc",
+    "md5" : "58980bba966759932458ebd5bb90e907",
+    "sha256" : "e2c7cc76e6a9e88bb7b8ac776a3128128904d83b6fe4c2fb99248e20213a4762"
+  },
+  "originalChecksums" : {
+    "sha256" : "e2c7cc76e6a9e88bb7b8ac776a3128128904d83b6fe4c2fb99248e20213a4762"
+  },
+  "uri" : "http://localhost:8081/artifactory/myapp-dev-local/myapp/1.2.0/myapp-1.2.0.tar.gz"
+}%
+
+
+
+prod:
+❯ shasum -a 256 promo.tar.gz
+e2c7cc76e6a9e88bb7b8ac776a3128128904d83b6fe4c2fb99248e20213a4762  promo.tar.gz
+
+
+думаю, сложнее проверять, 
+то же самое находится в проде, или нет
